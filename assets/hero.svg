@@ -1,0 +1,50 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Le Chat AI — Independent guide to Mistral's Le Chat</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF3E8"/>
+      <stop offset="1" stop-color="#FFE1CC"/>
+    </linearGradient>
+    <linearGradient id="markGrad" x1="200" y1="180" x2="380" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F58A4E"/>
+      <stop offset="0.55" stop-color="#E85A3A"/>
+      <stop offset="1" stop-color="#C8362C"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9C2A20"/>
+      <stop offset="1" stop-color="#C8362C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g transform="translate(140 175) scale(4.5)">
+    <path d="M14 14 L20 6 L26 16 L38 16 L44 6 L50 14
+             C56 16 58 22 58 28
+             L58 38
+             C58 46 52 50 44 50
+             L26 50
+             L18 58
+             L20 50
+             C12 48 6 44 6 38
+             L6 22
+             C6 18 9 15 14 14 Z"
+          fill="url(#markGrad)"
+          stroke="#FFE9D2"
+          stroke-width="1.5"
+          stroke-linejoin="round"/>
+    <circle cx="22" cy="33" r="3" fill="#FFF7EC"/>
+    <circle cx="32" cy="33" r="3" fill="#FFF7EC"/>
+    <circle cx="42" cy="33" r="3" fill="#FFF7EC"/>
+  </g>
+  <text x="500" y="290" font-family="-apple-system, 'Segoe UI', Roboto, Inter, system-ui, sans-serif"
+        font-size="96" font-weight="700" fill="url(#textGrad)">Le Chat AI</text>
+  <text x="500" y="360" font-family="-apple-system, 'Segoe UI', Roboto, Inter, system-ui, sans-serif"
+        font-size="32" font-weight="500" fill="#7A2A1F">Guide independant a Le Chat de Mistral</text>
+  <text x="500" y="408" font-family="-apple-system, 'Segoe UI', Roboto, Inter, system-ui, sans-serif"
+        font-size="26" font-weight="400" fill="#9A4030" opacity="0.85">Comparatifs, tutoriels, tarifs · Chat instantane</text>
+  <rect x="500" y="455" width="180" height="44" rx="22" fill="url(#markGrad)"/>
+  <text x="590" y="484" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Roboto, Inter, system-ui, sans-serif"
+        font-size="20" font-weight="600" fill="#FFFFFF">Chat Now</text>
+  <text x="500" y="540" font-family="-apple-system, 'Segoe UI', Roboto, Inter, system-ui, sans-serif"
+        font-size="18" font-weight="400" fill="#9A4030" opacity="0.7">lechatai.online · Not affiliated with Mistral AI</text>
+</svg>
