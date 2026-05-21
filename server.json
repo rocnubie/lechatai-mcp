@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rocnubie/lechatai-mcp",
+  "title": "Le Chat AI MCP",
+  "description": "Le Chat AI walks through Mistral's Le Chat - Free/Pro/Team pricing, Flash Answers, Deep Research,",
+  "version": "0.1.0",
+  "websiteUrl": "https://lechatai.online",
+  "repository": {
+    "url": "https://github.com/rocnubie/lechatai-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/rocnubie/lechatai-mcp/main/assets/hero.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ]
+}
